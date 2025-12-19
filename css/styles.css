@@ -172,11 +172,7 @@ input {
 }
 
 /*=============== HEADER & NAV ===============*/
-.header {
-  /* Loại bỏ div.header bọc ngoài, sử dụng trực tiếp header.header */
-  /* Hoặc giữ lại div.header và loại bỏ class .header trên thẻ <header> */
-  /* Giữ nguyên cấu trúc ban đầu, chỉ loại bỏ thẻ div.header thừa */
-}
+
 
 .header__top {
   background-color: var(--first-color-alt);
@@ -686,9 +682,7 @@ color: var(--first-color);
   color:black; /* Kế thừa màu chữ */
 }
 
-.deals__group {
-  /* Để nhóm các phần tử lại */
-}
+
 
 .deals__brand {
   color: var(--first-color);
@@ -784,9 +778,6 @@ color: var(--first-color);
   gap: 1.5rem;
 }
 
-.showcase__wrapper {
-  /* Loại bỏ grid-template-columns ở đây, sử dụng ở showcase__container */
-}
 
 .showcase__wrapper .section__title {
   font-size: var(--normal-font-size);
